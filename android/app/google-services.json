@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "247130776302",
+    "project_id": "deliverypluss-899e1",
+    "storage_bucket": "deliverypluss-899e1.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:247130776302:android:66e1c2c82fad261f8b09ff",
+        "android_client_info": {
+          "package_name": "com.plusdelivery.delivery_plus"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAYAa3ZuwFFdgnATt8h8gHhnP2lNzuCxLI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
